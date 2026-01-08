@@ -1,0 +1,41 @@
+{
+  "mcpServers": {
+    "google-sheets": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-google-sheets"],
+      "env": {
+        "GOOGLE_SHEETS_CREDENTIALS_PATH": "${HOME}/.config/google-sheets/credentials.json"
+      },
+      "description": "Google Sheets integration for exporting audit results"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-playwright"],
+      "description": "Browser automation for responsive design testing and page analysis"
+    },
+    "pulse-fetch": {
+      "command": "npx",
+      "args": ["-y", "@anthropic/mcp-pulse-fetch"],
+      "description": "Fast URL fetching for sitemap and page content retrieval"
+    }
+  },
+  "_comments": {
+    "note": "Additional MCP servers can be configured based on your setup",
+    "ahrefs": {
+      "description": "Ahrefs API integration - requires custom MCP server",
+      "setup": "Set AHREFS_API_KEY environment variable and configure custom MCP server path"
+    },
+    "gsc": {
+      "description": "Google Search Console integration - requires custom MCP server",
+      "setup": "Configure with GSC API credentials"
+    },
+    "zoho-projects": {
+      "description": "Zoho Projects integration for client/credential lookups",
+      "setup": "Configure with Zoho API credentials"
+    },
+    "screaming-frog": {
+      "description": "Screaming Frog SEO Spider CLI",
+      "setup": "Install Screaming Frog and ensure CLI is in PATH"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "mesleepingallday-marketplace",
+  "owner": {
+    "name": "mesleepingallday",
+    "email": "your-email@example.com"
+  },
+  "metadata": {
+    "description": "SEO and web audit tools for Claude Code",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "seo-audit",
+      "source": "./plugins/seo-audit",
+      "description": "Comprehensive SEO audits with Google Sheets, Ahrefs, and MCP integrations",
+      "version": "1.0.0",
+      "category": "development",
+      "tags": ["seo", "audit", "google-sheets", "ahrefs", "web"],
+      "author": {
+        "name": "mesleepingallday"
+      },
+      "repository": "https://github.com/mesleepingallday/claude-marketplace",
+      "license": "MIT"
+    }
+  ]
+}
