@@ -124,17 +124,32 @@ your-plugin/
 
 ## Updating Plugins
 
-To get the latest plugin versions:
+### Check for Updates
 
 ```bash
+# Refresh marketplace to see latest versions
 /plugin marketplace update
 ```
 
-Then reinstall any plugins you want to update:
+### Install Updates
 
 ```bash
+# Reinstall to get the latest version
 /plugin install seo-audit@mesleepingallday-marketplace
 ```
+
+### Version History
+
+| Version | Date | Changes |
+|---------|------|---------|
+| 1.0.0 | 2025-01 | Initial release |
+
+### Update Notifications
+
+Currently, Claude Code doesn't auto-notify plugin updates. We recommend:
+- Run `/plugin marketplace update` periodically
+- Watch the [GitHub releases](https://github.com/mesleepingallday/claude-marketplace/releases)
+- Star the repo to get notified of new releases
 
 ## Support
 
